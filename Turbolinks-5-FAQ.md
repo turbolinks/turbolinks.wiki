@@ -30,9 +30,10 @@ Note that the API has changed. In particular, all of the Turbolinks Classic even
 
 #### Where can I find the iOS and Android adapters?
 
-Our iOS and Android adapters let you build hybrid apps which combine native navigation patterns with a single shared web view.
+* [iOS Adapter](https://github.com/turbolinks/turbolinks-ios)
+* [Android Adapter](https://github.com/turbolinks/turbolinks-android)
 
-We plan on open-sourcing these adapters in the next few weeks. To see the adapters in action, check out our [Basecamp 3 for iOS](https://itunes.apple.com/us/app/id1015603248) and [Basecamp 3 for Android](https://play.google.com/store/apps/details?id=com.basecamp.bc3) apps.
+Our iOS and Android adapters let you build hybrid apps which combine native navigation patterns with a single shared web view. To see the adapters in action, check out our [Basecamp 3 for iOS](https://itunes.apple.com/us/app/id1015603248) and [Basecamp 3 for Android](https://play.google.com/store/apps/details?id=com.basecamp.bc3) apps.
 
 #### Will my third-party libraries work with Turbolinks 5?
 
