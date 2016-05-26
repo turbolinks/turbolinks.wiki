@@ -12,6 +12,6 @@ every post has different content ```= include_gon```.If it was included in head 
     //]]>
     </script>
 ```
-include gon in head tag will merge the CDATA.  
+include gon in head tag will merge the change.  
 so the the correct approach is that **include gon in body**  
 Every visist , whether application visit or restoration visit, replaces the body. the content you render in page always is correspond with the post.
