@@ -5,13 +5,19 @@ To ensure that a Vue can be rebuilt on each `turbolinks:load` event be they a ne
 [`vue-turbolinks`](https://github.com/jeffreyguenther/vue-turbolinks) provides a mixin to do just that. It provides `beforeMount` and `destroyed` functions for restoring the element to its pre-mount state:
 
 ``` javascript
-var TurbolinksAdapter = {
-  beforeMount: function(){
-    document.addEventListener('turbolinks:before-cache', () => {
-      this.$destroy();
-    });
+function handleVueDestruction(vue) {
+  document.addEventListener('turbolinks:before-render', function teardown() {
+    vue.$destroy();
+    document.removeEventListener('turbolinks:before-render', teardown);
+  });
+}
 
-    this.$originalEl = this.$el.outerHTML;
+var TurbolinksAdapter = {
+  beforeMount: function() {
+    if (this.$el.parentNode) {
+      handleVueDestruction(this);
+      this.$originalEl = this.$el.outerHTML;
+    }
   },
   destroyed: function() {
     this.$el.outerHTML = this.$originalEl;
