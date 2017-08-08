@@ -40,4 +40,4 @@ document.addEventListener('turbolinks:load', () => {
 });
 ```
 
-This adapter is ready for use in Rails using [webpacker](https://github.com/rails/webpacker). See the [README](https://github.com/jeffreyguenther/vue-turbolinks/blob/master/LICENSE.md) for installation instructions.
+This adapter is ready for use in Rails using [webpacker](https://github.com/rails/webpacker). See the [README](https://github.com/jeffreyguenther/vue-turbolinks/blob/master/README.md) for installation instructions.
