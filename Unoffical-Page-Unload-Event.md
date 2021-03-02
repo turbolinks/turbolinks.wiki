@@ -11,8 +11,8 @@ var dispatchUnloadEvent = function() {
   document.dispatchEvent(event);
 }
 
-document.addEventListener("beforeunload", dispatchUnloadEvent)
-document.addEventListener("turbolinks:before-render", dispatchUnloadEvent)
+document.addEventListener("beforeunload", dispatchUnloadEvent);
+document.addEventListener("turbolinks:before-render", dispatchUnloadEvent);
 ```
 
 Source: https://github.com/turbolinks/turbolinks/issues/146#issuecomment-234680174
