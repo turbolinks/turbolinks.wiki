@@ -1,3 +1,4 @@
+```javascript
 // OVERRIDE setInterval FUNCTION SO THEY ARE CLEARED UPON LEAVING THE PAGE WITH TURBOLINKS
 var setIntervalPool = [];
 
