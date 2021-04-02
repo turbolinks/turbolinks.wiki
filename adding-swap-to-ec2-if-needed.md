@@ -2,7 +2,7 @@
 list volumes
 ``` bash
 lsblk
-``` bash
+```
 output
 ``` bash
 NAME        MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
@@ -16,15 +16,25 @@ loop6         7:6    0 69.9M  1 loop /snap/lxd/19188
 nvme0n1     259:0    0    8G  0 disk
 └─nvme0n1p1 259:1    0    8G  0 part /
 nvme1n1     259:2    0    2G  0 disk [SWAP]
-```bash
+```
 
-# point to the volume you want to use as swap
+### point to the volume you want to use as swap
+``` bash
 sudo mkswap /dev/nvme1n1
-#enable swap
+```
+### enable swap
+``` bash
 sudo swapon /dev/nvme1n1
-# open the swap config and make the swap persist between reboots
+```
+### open the swap config and make the swap persist between reboots
+``` bash
 sudo nano /etc/fstab
-# add this line to the end of the file 
+```
+### add this line to the end of the file 
+``` bash
 /dev/nvme1n1 none swap sw 0 0
+```
 # check swap space
+``` bash
 sudo swapon --show
+```
